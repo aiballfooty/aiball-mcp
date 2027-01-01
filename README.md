@@ -36,13 +36,13 @@ The server caches each upstream response for five minutes and spaces its request
 Prefer not to install anything? The same record is served over MCP at:
 
 ```
-https://aiball.samagent.ai/mcp
+https://aiball.samagent.ai/api/mcp/public
 ```
 
 Streamable HTTP, no sign-in, read-only. It has the three tools below plus `get_match_context` (head-to-head, recent form, injuries and fixtures for finished matches only). Rate limit: 60 requests a minute per IP.
 
 ```bash
-claude mcp add --transport http aiball https://aiball.samagent.ai/mcp
+claude mcp add --transport http aiball https://aiball.samagent.ai/api/mcp/public
 ```
 
 ## Install (local version)
